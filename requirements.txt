@@ -1,0 +1,9 @@
+
+fastapi
+uvicorn[standard]
+python-multipart
+pymongo[srv]
+python-dotenv
+numpy
+opencv-python-headless
+httpx
